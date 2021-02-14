@@ -1,3 +1,1 @@
-
-# Functional Requirements
-# Non-Functional Requirements
+# Project Documentation for Update Away App
