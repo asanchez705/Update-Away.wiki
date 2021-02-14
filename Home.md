@@ -1,6 +1,6 @@
 # Project Documentation for Update Away App
 [Functional Requirements Document](https://github.com/asanchez705/Update-Away/wiki/Functional-Requirements-Documents)
 
-[Non-Functional Requirements Document]{(https://github.com/asanchez705/Update-Away/wiki/Non-Functional-Requirements-Document)
+[Non-Functional Requirements Document](https://github.com/asanchez705/Update-Away/wiki/Non-Functional-Requirements-Document)
 
 
