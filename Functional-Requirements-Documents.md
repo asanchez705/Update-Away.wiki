@@ -8,3 +8,6 @@
 |4|A user should be able to manually update software from mobile device | High | |
 |5|A user should be able to allow automatic updates to occur on app for software | High | |
 |6|A user should be able to update using wifi or cellular | High | |
+|7|A user should be able to leave a review for the app | High | None |
+|8|A user should be able to report an issue with the app | High | None|
+|9|A user should be able to uninstall the app | High | 
