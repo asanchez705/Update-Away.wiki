@@ -1,6 +1,6 @@
 # Non-Functional Requirements
 | ID | Requirement | Priority | Comment |
 | --- | --- | --- | --- |
-|1|A user should be able to leave a review for the app | High | None |
-|2|A user should be able to report an issue with the app | High | None|
-|3|A user should be able to uninstall the app | High | |
+|1|The app should be user friendly | High | None |
+|2|The app should be usable anywhere | High | None|
+|3|The app is in English | High | |
