@@ -13,3 +13,5 @@
 |9|A user should be able to uninstall the app | High | 
 |10|A user should be able to update software | High | 
 |11|A user should be able to give feedback | High | 
+|12|A user should be able to see a list of software to delete | High | None|
+|13|A user should be able to choose how they want to be notified. Text, email, or a banner on mobile device | Low | |
