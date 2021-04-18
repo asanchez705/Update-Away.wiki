@@ -15,8 +15,8 @@
 
 [Customer Feedback Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Customer-Feedback-Sequence-Diagram)
 
-[Uninstall the App Sequence Diagram]
+[Uninstall the App Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Uninstall-the-App-Sequence-Diagram)
 
-[Notification Preferences Sequence Diagram]
+[Notification Preferences Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Notification-Preferences-Sequence-Diagram)
 
-[Delete Software Sequence Diagram]
+[Delete Software Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Delete-Software-Sequence-Diagram)
