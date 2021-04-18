@@ -11,4 +11,12 @@
 
 [Login Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Login-Sequence-Diagram)
 
-[Software Updates Diagram](https://github.com/asanchez705/Update-Away/wiki/Software-Updates-Diagram)
+[Software Updates Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Software-Updates-Diagram)
+
+[Customer Feedback Sequence Diagram]
+
+[Uninstall the App Sequence Diagram]
+
+[Notification Preferences Sequence Diagram]
+
+[Delete Software Sequence Diagram]
