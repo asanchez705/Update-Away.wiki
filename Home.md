@@ -9,7 +9,7 @@
 
 [Login Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Login-Sequence-Diagram)
 
-[Software Updates Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Software-Updates-Diagram)
+[Software Updates Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Software-Updates-Sequence-Diagram)
 
 [Customer Feedback Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Customer-Feedback-Sequence-Diagram)
 
