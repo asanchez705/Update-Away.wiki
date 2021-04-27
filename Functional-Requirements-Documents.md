@@ -15,3 +15,5 @@
 |11|A user should be able to give feedback | High | 
 |12|A user should be able to see a list of software to delete | High | None|
 |13|A user should be able to choose how they want to be notified. Text, email, or a banner on mobile device | Low | |
+|14|A user should be able to login | High | |
+|15|A user should be able to register for an account | High | |
