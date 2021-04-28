@@ -11,6 +11,8 @@
 
 [Software Updates Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Software-Updates-Sequence-Diagram)
 
+[Software Network Updates Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Software-Network-Updates-Sequence-Diagram)
+
 [Report Issue Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Report-Issue-Sequence-Diagram)
 
 [Rate App Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Rate-App-Sequence-Diagram)
