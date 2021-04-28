@@ -13,6 +13,8 @@
 
 [Report Issue Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Report-Issue-Sequence-Diagram)
 
+[Rate App Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Rate-App-Sequence-Diagram)
+
 [Uninstall the App Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Uninstall-the-App-Sequence-Diagram)
 
 [Notification Preferences Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Notification-Preferences-Sequence-Diagram)
