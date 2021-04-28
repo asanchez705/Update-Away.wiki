@@ -11,7 +11,7 @@
 
 [Software Updates Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Software-Updates-Sequence-Diagram)
 
-[Customer Feedback Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Customer-Feedback-Sequence-Diagram)
+[Report Issue Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Report-Issue-Sequence-Diagram)
 
 [Uninstall the App Sequence Diagram](https://github.com/asanchez705/Update-Away/wiki/Uninstall-the-App-Sequence-Diagram)
 
