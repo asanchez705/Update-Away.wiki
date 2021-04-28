@@ -3,7 +3,7 @@
 | ID | Requirement | Priority | Comment |
 | --- | --- | --- | --- |
 |1|A user should be able to choose which software to update | High | None |
-|2|A user should be able to delete the software from list | High | None|
+|2|A user should be able to edit software list | High | None|
 |3|A user should be able to choose if they want notifications. Text, email, or a banner on mobile device | Low | |
 |4|A user should be able to manually or automatically update software from mobile device | High | |
 |5|A user should be able to update using wifi or cellular | High | |
